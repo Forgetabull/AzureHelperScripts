@@ -1,3 +1,5 @@
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 # AzureHelperScripts
 
 This is a repo of handy Azure scripts that either use azure cli or microsoft graphql in order to perform actions that I had trouble doing otherwise.  These scripts (or variants of) were quite useful for automation.
